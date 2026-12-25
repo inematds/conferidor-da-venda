@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conferidor da venda: o truque do tablet, o que é verdade e onde está o risco</title>
+<meta name="description" content="Vender no tablet não muda o imposto se o cliente sai da loja com o produto. Responda cinco perguntas e veja o que levar ao contador.">
+<meta property="og:title" content="Venda no tablet: o que é verdade e onde está o risco">
+<meta property="og:description" content="Cinco perguntas para saber se a venda é interna ou interestadual. Grátis no inema.club.">
+<meta property="og:image" content="https://inematds.github.io/conferidor-da-venda/guia/assets/banner.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/conferidor-da-venda/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/conferidor-da-venda/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/conferidor-da-venda/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .logo{color:var(--amb-t)}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.topo-sec{margin:0}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* o que é: as duas letras */
+  .gemeas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;max-width:640px}
+  .gemea{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .gemea.f{border-color:var(--bad);background:var(--badbg)}
+  .gemea .letra{font:700 4.2rem/1.1 "JetBrains Mono",monospace}
+  .gemea .cod{font:700 1rem "JetBrains Mono",monospace;margin-top:6px}
+  .gemea .rot{font:600 .78rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+  .gemea.f .rot{color:var(--bad)}
+  .exemplo{display:inline-block;font:700 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--fill);color:var(--tinta);border-radius:999px;padding:.25em .7em;margin-left:.4em;vertical-align:middle}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+
+  /* as 3 respostas: faixa com animação à esquerda */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:400px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .analogia{margin-top:4px}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .scan{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px 14px 16px}
+  .scan .ctl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .scan .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .scan .lbl{font:600 .72rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
+  .letras{display:flex;flex-wrap:wrap;gap:3px}
+  .lt{position:relative;display:flex;flex-direction:column;align-items:center;min-width:26px}
+  .lt .c{display:block;width:100%;text-align:center;font:700 1.35rem/1.6 "JetBrains Mono",monospace;border:1px solid var(--line);border-radius:6px;background:var(--card);transition:background .25s,border-color .25s,color .25s}
+  .lt .r{font:600 .62rem/1.2 Sora,sans-serif;color:var(--bad);margin-top:4px;min-height:1.6em;text-align:center;opacity:0;transition:opacity .25s;white-space:nowrap}
+  .lt.cur .c{border-color:var(--amb)}
+  .lt.ok .c{color:var(--txt)}
+  .lt.imp .c{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .lt.imp .r{opacity:1}
+  .lt.esp .c{border-color:var(--amb);border-style:dashed}
+  .lt.esp .r{opacity:1;color:var(--mut)}
+  .verdade{font:700 1.05rem "JetBrains Mono",monospace;min-height:1.6em;overflow-wrap:anywhere;opacity:0;transition:opacity .3s}
+  .veredito{margin-top:12px;border-radius:10px;padding:10px 12px;font:700 .95rem Sora,sans-serif;opacity:0;transition:opacity .3s;border:1px solid var(--line)}
+  .veredito.s{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .veredito.a{border-color:var(--amb);border-style:dashed}
+  .veredito.k{border-color:var(--ok);color:var(--ok)}
+  .scan.fim .verdade,.scan.fim .veredito{opacity:1}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .msgs{display:grid;gap:10px;margin-top:6px}
+  .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
+  .msg u{color:#53bdeb;text-decoration:underline}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* vídeos */
+  .video16{margin-top:26px;position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:860px}
+  .video16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+  .tresv{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+    .gemea .letra{font-size:3.2rem}
+    .lt{min-width:22px}
+    .lt .c{font-size:1.1rem}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+
+  /* cenas (novo-guia.py): base comum; o desenho de cada cena vem do <style> do corpo */
+  .scan [data-at]{opacity:.16;transition:opacity .3s,transform .3s,background .3s,border-color .3s}
+  .scan [data-at].on{opacity:1}
+  .scan .ctl>span{min-width:0}.scan .ctl button{flex:none;min-height:32px}
+  .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .q-img img{display:block;width:100%;height:100%;object-fit:cover}
+  /* mapa "O que gasta IA" (#custos, D40): no celular cada etapa vira um bloco, para a variável aparecer sem arrastar */
+  #custos .tres-c{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:26px 0}
+  #custos code{overflow-wrap:anywhere}#custos table{width:100%;border-collapse:collapse}
+  @media(max-width:820px){#custos .tres-c{grid-template-columns:1fr}}
+  @media(max-width:540px){#custos table{min-width:0;display:block}#custos tbody,#custos thead{display:block}#custos tr:first-child{display:none}
+    #custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos td{display:block;padding:1px 0;border:0}#custos td:first-child{font-family:Sora;font-weight:800}}
+  .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
+
+.uf{border:2px dashed var(--dash);border-radius:12px;padding:12px;min-width:0;text-align:center}.uf>b{display:block;font:700 .85rem Sora,sans-serif;margin-bottom:10px}
+.uf.baixo{margin-top:10px}.fila{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.pc{display:inline-block;padding:.5em .7em;border-radius:9px;border:1px solid var(--line);background:var(--card);opacity:.28;transform:translateY(6px);transition:opacity .3s,transform .3s}
+.pc.on{opacity:1;transform:none}.pc.cur{border-color:var(--fill)}
+.rota{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:center}.div{text-align:center;border-left:2px dashed var(--dash);padding-left:8px}.div i{display:block;font-size:.8rem;color:var(--mut)}
+.fim-c{margin:14px 0 0;text-align:center;opacity:0;transition:opacity .3s}.fim-c.on{opacity:1}
+@media(prefers-reduced-motion:reduce){.pc,.fim-c{transition:none}}
+</style>
+</head>
+<body>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">🧾 Conferidor da venda</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Seções"><a href="#jeitos">3 respostas</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#prova">Medido</a></nav>
+  <span class="lang" aria-label="Idioma"><a class="on" aria-current="true" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="h-top">
+<h1>
+<span class="marcao"><span class="nm">Conferidor da venda</span> <span class="esp">o truque do tablet: o que é verdade e onde está o risco</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">A venda foi no tablet.</span> <span class="l">O produto saiu da loja.</span> <span class="l"><em>O imposto não mudou.</em></span></span>
+</h1>
+<p class="lead">Um vídeo promete trocar 18% de ICMS, o imposto estadual sobre a venda, por 1,4%: a venda passa no tablet e é registrada como se fosse de Santa Catarina. Se o cliente sai da loja com o produto, não é assim. Responda cinco perguntas e veja o que levar ao seu contador.</p>
+</div>
+<figure class="f2"><img alt="Banner Venda no tablet: vendedor com um tablet e cliente saindo da loja com uma sacola" height="788" src="assets/banner.jpg" width="1400"/></figure>
+<div class="h-bot">
+<div class="cta">
+<a class="btn" href="https://inematds.github.io/conferidor-da-venda/conferidor/">Conferir uma venda agora</a>
+<a class="btn ghost" href="#comecar">Pedir ajuda a uma IA</a>
+</div>
+<ul class="fatos">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Grátis. Abre no navegador, sem conta e sem instalar.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Cada resposta mostra a regra oficial em que se apoia.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Não é consultoria: a palavra final é do seu contador.</span></li>
+</ul>
+</div>
+<figure class="f1"><img alt="Cliente sai da loja de sapatos com o produto na sacola" height="733" src="assets/hero.jpg" width="1100"/></figure>
+</div></header>
+
+<main>
+
+<section id="resumo"><div class="wrap"><div class="col">
+<p class="kicker">Para que serve este kit</p>
+<p class="frase"><strong>Você quer pagar o imposto certo, sem cair em truque que vira problema com o Fisco.</strong> Este kit gratuito traz três coisas:</p>
+<ul class="tres-j">
+<li>o conferidor: cinco perguntas que dizem se a venda é interna, interestadual ou se depende;</li>
+<li>as perguntas que você leva ao contador em cada caso;</li>
+<li>a conta de exemplo que mostra de onde sai o 1,4%.</li>
+</ul>
+<p class="mut">O conferidor trata de venda para consumidor final. Ele não calcula o imposto da sua empresa.</p>
+<h2 style="margin-top:44px">Venda interna e venda interestadual</h2>
+<p class="sub">Venda interna é aquela em que o produto circula dentro de um Estado só. Venda interestadual é aquela em que o produto cruza a divisa. Para a Fazenda de São Paulo, o que decide é o caminho da mercadoria. O aparelho usado na venda não entra na conta.</p>
+<p class="analogia"><b>Como no dia a dia:</b> uma encomenda com etiqueta de Florianópolis que nunca saiu do bairro. A etiqueta diz uma coisa, o caminho diz outra. A regra olha o caminho.</p>
+</div></div></section>
+
+<section id="quem"><div class="wrap">
+<p class="kicker">Para quem</p>
+<h2>É para você se…</h2>
+<div class="publicos">
+<article class="pub"><img alt="Dona de loja atrás do balcão, com um tablet ao lado" class="quem-img" height="507" loading="lazy" src="assets/quem-loja.jpg" width="760"/>
+<h3>Você tem loja e ouviu falar do truque</h3>
+<p>Alguém disse que passar a venda no tablet derruba o imposto. Você quer saber se é verdade antes de mexer no caixa.</p>
+<p class="usa">Usa: o conferidor</p></article>
+<article class="pub"><img alt="Dono de loja no estoque, entre caixas prontas para envio" class="quem-img" height="507" loading="lazy" src="assets/quem-site.jpg" width="760"/>
+<h3>Você também vende pelo site</h3>
+<p>Uma parte sai na sacola, outra vai pelo correio para outro Estado. Você quer separar os dois casos sem misturar as notas.</p>
+<p class="usa">Usa: o conferidor e a conta de exemplo</p></article>
+<article class="pub"><img alt="Contadora na mesa de trabalho, com papéis e computador" class="quem-img" height="507" loading="lazy" src="assets/quem-contador.jpg" width="760"/>
+<h3>Você vai conversar com o contador</h3>
+<p>Você quer chegar com a situação descrita e as perguntas certas. A conversa rende mais quando as fontes já estão na mão.</p>
+<p class="usa">Usa: as perguntas e as fontes</p></article>
+</div>
+</div></section>
+
+<section id="passos"><div class="wrap">
+<figure class="largo topo-sec"><img alt="Banner com as cinco perguntas do conferidor e o que levar ao contador" height="788" loading="lazy" src="assets/banner-grade.jpg" width="1400"/></figure>
+<hr class="risco"/>
+<p class="kicker">Como funciona</p>
+<h2>Do balcão ao contador, em 3 passos</h2>
+<p class="sub">Você responde, o programa compara com a regra escrita e o contador decide.</p>
+<div class="passos">
+<article class="passo">
+<header><span class="n">1</span><h3>Você descreve a venda</h3></header>
+<div class="quem"><span class="tag">Você</span><p>Responde onde o cliente comprou, de que Estado o produto saiu, como ele recebeu, de que Estado é a nota e quem comprou.</p></div>
+<p class="porque"><span>Por quê</span> A regra olha o caminho do produto. Sem saber de onde saiu e onde chegou, ninguém responde.</p>
+</article>
+<article class="passo">
+<header><span class="n">2</span><h3>O conferidor aponta o caso</h3></header>
+<div class="quem"><span class="tag prog">O programa</span><p>Mostra INTERNA, INTERESTADUAL ou DEPENDE, explica o motivo e dá o link da regra. Se a nota é de um Estado e o produto circulou só em outro, ele avisa.</p></div>
+<p class="porque"><span>Por quê</span> Você vê a fonte e pode conferir, em vez de confiar em vídeo de rede social.</p>
+</article>
+<article class="passo">
+<header><span class="n">3</span><h3>Você leva ao contador</h3></header>
+<div class="quem"><span class="tag">Você</span><p>Mostra o resultado e faz as perguntas da lista. Quem conhece a sua empresa dá a resposta final.</p></div>
+<p class="porque"><span>Por quê</span> Produto, regime da empresa e Estado mudam o imposto, e isso o conferidor não vê.</p>
+</article>
+</div>
+</div></section>
+
+<section id="jeitos"><div class="wrap">
+<p class="kicker">As 3 respostas</p>
+<h2>Interna, interestadual ou depende: o que cada uma quer dizer</h2>
+<p class="sub">Cada animação mostra o caminho de um tênis de exemplo, da compra até o cliente.</p>
+<div class="jeitos-l">
+<article class="jeito-l">
+<div class="scan" data-cena="4"><div class="ctl"><span>Comprou no tablet e levou na mão</span><button data-btn="" type="button">Pausar</button></div>
+<div class="uf so"><b>São Paulo</b><div class="fila"><span class="pc" data-at="1">🏬 Loja</span><span class="pc" data-at="2">📱 Tablet</span><span class="pc" data-at="3">🛍️ Cliente sai com o tênis</span></div></div>
+<p class="fim-c" data-at="4">O tênis não saiu de São Paulo: <b>INTERNA</b></p></div>
+<div class="jl-txt">
+<p class="num">Resposta 1</p>
+<h3>INTERNA</h3>
+<p class="bom">O produto circulou dentro de um Estado só.</p>
+<p>É o caso do truque do tablet. A Fazenda de São Paulo já respondeu que a venda é interna mesmo quando a nota é de uma empresa de outro Estado, salvo casos específicos. Registrar essa venda como se fosse de Santa Catarina traz risco de autuação.</p>
+<p class="analogia">O que fazer: confira com o contador se a nota está saindo como venda interna.</p>
+<ul class="chips"><li>levou na mão</li><li>entregue no mesmo Estado</li><li>tablet não muda nada</li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan" data-cena="4"><div class="ctl"><span>Comprou no site e recebeu em casa</span><button data-btn="" type="button">Pausar</button></div>
+<div class="rota"><div class="uf"><b>Santa Catarina</b><span class="pc" data-at="1">📦 Estoque</span></div><div class="div"><span class="pc" data-at="2">🚚</span><i>divisa</i></div><div class="uf"><b>São Paulo</b><span class="pc" data-at="3">🏠 Casa</span></div></div>
+<p class="fim-c" data-at="4">O tênis cruzou a divisa: <b>INTERESTADUAL</b></p></div>
+<div class="jl-txt">
+<p class="num">Resposta 2</p>
+<h3>INTERESTADUAL</h3>
+<p class="bom">Compra a distância, e o produto cruza a divisa até o cliente.</p>
+<p>É aqui que o benefício de Santa Catarina, o TTD 478, pode entrar na conversa. Ele trata de venda por internet ou telefone direto ao consumidor de outro Estado. A empresa precisa de registro, contribui para fundos do Estado e abre mão dos créditos das compras. Também deve ao Estado do cliente a diferença de alíquota, o DIFAL.</p>
+<p class="analogia">O que fazer: pergunte ao contador quem recolhe o DIFAL e guarde o comprovante de entrega.</p>
+<ul class="chips"><li>compra a distância</li><li>envio de um Estado a outro</li><li>DIFAL para o destino</li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan" data-cena="4"><div class="ctl"><span>Comprou na loja, recebe de outro Estado</span><button data-btn="" type="button">Pausar</button></div>
+<div class="uf so"><b>São Paulo</b><div class="fila"><span class="pc" data-at="1">🏬 Pagou na loja</span><span class="pc" data-at="3">🏠 Recebeu em casa</span></div></div>
+<div class="uf so baixo"><b>Santa Catarina</b><div class="fila"><span class="pc" data-at="2">📦 Saiu daqui</span></div></div>
+<p class="fim-c" data-at="4">Compra presencial com envio de fora: <b>DEPENDE</b></p></div>
+<div class="jl-txt">
+<p class="num">Resposta 3</p>
+<h3>DEPENDE</h3>
+<p class="bom">Um pedaço da venda aponta para cada lado.</p>
+<p>O produto vem de outro Estado, mas a compra foi presencial. A Fazenda de Santa Catarina respondeu que compras presenciais não entram no benefício. O conferidor também responde DEPENDE quando o produto cruza a divisa com nota de um Estado diferente daquele de onde saiu, ou quando quem compra é empresa que paga ICMS.</p>
+<p class="analogia">O que fazer: não decida sozinho. Leve o caso inteiro ao contador.</p>
+<ul class="chips"><li>loja com entrega de fora</li><li>cruza a divisa com nota de outro Estado</li><li>empresa comprando</li></ul>
+</div>
+</article>
+</div>
+<div class="tabela-wrap">
+<table class="tabela">
+<thead><tr><th></th><th>INTERNA</th><th>INTERESTADUAL</th><th>DEPENDE</th></tr></thead>
+<tbody>
+<tr><th>Caminho do produto</th><td>fica em um Estado</td><td>cruza a divisa</td><td>cruza a divisa, mas algo não combina</td></tr>
+<tr><th>Exemplo</th><td>cliente sai com a sacola</td><td>pedido no site, entrega em casa</td><td>pagou na loja, chega de outro Estado</td></tr>
+<tr><th>O tablet muda algo?</th><td>não</td><td>não, o que conta é o envio</td><td>não, o que conta é a operação toda</td></tr>
+<tr><th>Próximo passo</th><td>conferir a nota interna</td><td>conferir DIFAL e comprovantes</td><td>contador antes de vender assim</td></tr>
+</tbody>
+</table>
+</div>
+</div></section>
+
+<section id="importantes"><div class="wrap">
+<p class="kicker">Questões importantes</p>
+<h2>Duas dúvidas que decidem o caso</h2>
+<div class="questao">
+<h3 class="q-tit"><span class="n">1</span>De onde sai o 1,4%?</h3>
+<p class="sub">O número não foi inventado, mas é só um pedaço da conta e vale para um caso específico. Fizemos a conta com os percentuais da regra de Santa Catarina, em uma venda a distância para um consumidor de São Paulo.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Produto importado</h3>
+<p>Em Santa Catarina ficam 1% e mais 0,4% para fundos do Estado. Dá o 1,4% do vídeo. Falta o DIFAL de 14% para São Paulo.</p>
+<p class="medido">Soma no exemplo: 15,4%.</p>
+</div>
+<div class="bloco">
+<h3>Produto nacional</h3>
+<p>Em Santa Catarina ficam 2% e mais 0,4% para os fundos, ou seja, 2,4%. Falta o DIFAL de 6% para São Paulo.</p>
+<p class="medido">Soma no exemplo: 8,4%.</p>
+</div>
+</div>
+<p class="sub">Conta simplificada, para produto com 18% em São Paulo. Ela ignora base de cálculo, fundo de pobreza, frete e o regime da empresa.</p>
+<p class="analogia"><b>Como no dia a dia:</b> é anunciar a entrada do carro como se fosse o preço. O número existe, mas vêm outras parcelas.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span class="n">2</span>Então o benefício de Santa Catarina é mentira?</h3>
+<p class="sub">Não. Ele existe e está no regulamento do ICMS de lá. O vídeo erra ao levar para dentro da loja uma regra feita para venda a distância.</p>
+<div class="duas">
+<div class="bloco">
+<h3>O que a regra pede</h3>
+<ul class="lista sim">
+<li><div><strong>Venda por internet ou telefone</strong><span>direto ao consumidor final que não paga ICMS.</span></div></li>
+<li><div><strong>Produto indo para outro Estado</strong><span>a operação precisa ser interestadual.</span></div></li>
+<li><div><strong>Registro e contribuição</strong><span>cadastro no sistema da Fazenda e repasse mínimo de 0,4% aos fundos.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que fica de fora</h3>
+<ul class="lista">
+<li><div><strong>Compra presencial</strong><span>a Fazenda catarinense respondeu isso em 2020, na consulta 26.</span></div></li>
+<li><div><strong>Venda dentro do próprio Estado</strong><span>a mesma resposta exclui operação interna.</span></div></li>
+<li><div><strong>Somar com outro benefício</strong><span>a regra proíbe acumular.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Como no dia a dia:</b> cupom que só vale no aplicativo. Ele é verdadeiro, mas não funciona no balcão.</p>
+</div>
+</div></section>
+
+<!-- SEM-IA: o conferidor é uma página com regra escrita; não chama IA nem API -->
+<section id="quanto-custa"><div class="wrap">
+<p class="kicker">Quanto custa</p>
+<h2>O conferidor é grátis, e não há cobrança por uso</h2>
+<p class="sub">Você só precisa de um navegador. O conferidor não usa IA nem serviço pago. Se quiser que a sua IA explique o resultado, ela trabalha pela assinatura que você já tiver no Claude Code ou no Codex, assistentes de IA que leem arquivos, e isso é opcional. A conversa com o contador é por sua conta.</p>
+</div></section>
+
+<section id="precisa"><div class="wrap">
+<p class="kicker">Antes de usar</p>
+<h2>O que você precisa ter, e o que o kit não promete</h2>
+<div class="duas">
+<div class="bloco">
+<h3>Você precisa de</h3>
+<ul class="lista sim">
+<li><div><strong>Um navegador.</strong><span>No celular ou no computador. Testado no Chromium, a base do Chrome, em 24/12/2026.</span></div></li>
+<li><div><strong>Saber de onde o produto saiu.</strong><span>E onde foi entregue, e de que Estado é a nota.</span></div></li>
+<li><div><strong>Um contador para decidir.</strong><span>O conferidor prepara a conversa, não a substitui.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O kit não promete</h3>
+<ul class="lista">
+<li><div><strong>Dizer quanto você paga.</strong><span>A conta é um exemplo simplificado, igual para todo mundo.</span></div></li>
+<li><div><strong>Valer igual em todo Estado.</strong><span>O critério do caminho do produto foi lido na Fazenda de São Paulo. Em outro Estado, confirme.</span></div></li>
+<li><div><strong>Ficar atualizado sozinho.</strong><span>As regras foram lidas em 24/12/2026. Lei muda.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<p class="kicker">O que vem no kit</p>
+<h2>Tudo o que você recebe, em uma lista</h2>
+<p class="sub">Este kit serve para você descobrir se uma venda é interna ou interestadual e chegar ao contador com as perguntas certas. Para isso, você recebe tudo o que está na lista abaixo, grátis e aberto. O conferidor responde em português.</p>
+<div class="duas">
+<div class="bloco">
+<h3>As peças principais</h3>
+<ul class="lista sim">
+<li><div><strong>Conferidor da venda</strong><span>cinco perguntas na tela e a resposta na hora, com o motivo e o aviso quando a nota não combina com o caminho do produto.</span></div></li>
+<li><div><strong>Perguntas para o contador</strong><span>a lista muda conforme o caso que você descreveu.</span></div></li>
+<li><div><strong>Conta de exemplo</strong><span>mostra de onde sai o 1,4% e o que falta somar, com produto nacional e importado.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que vem junto</h3>
+<ul class="lista sim">
+<li><div><strong>Links das regras</strong><span>cada resposta aponta a página oficial em que se apoia.</span></div></li>
+<li><div><strong>Versão para o terminal</strong><span>a mesma regra, para quem prefere digitar ou ligar a outro programa.</span></div></li>
+<li><div><strong>Testes da regra</strong><span>14 conferências automáticas, entre elas o caso do tablet.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section id="comecar"><div class="wrap"><div class="col">
+<p class="kicker">Na prática</p>
+<h2>Confira uma venda sua, ou peça ajuda à sua IA</h2>
+<ol class="tres">
+<li><p>Escolha uma venda real da semana e abra o <a href="https://inematds.github.io/conferidor-da-venda/conferidor/">conferidor</a>.</p></li>
+<li><p>Responda as cinco perguntas e leia o motivo.</p></li>
+<li><p>Mande a lista de perguntas ao seu contador. Se quiser entender melhor antes, cole o pedido abaixo na sua IA.</p></li>
+</ol>
+<div class="pedido">
+<div class="pedido-barra">
+<p>O texto é para a IA. Você só precisa copiar.</p>
+<button class="btn" id="copiar" type="button">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar o pedido</span></button>
+</div>
+<pre id="pedidoTxt">Leia o repositório https://github.com/inematds/conferidor-da-venda (o README e o arquivo conferidor/regra.js). Me explique em linguagem simples a diferença entre venda interna e interestadual. Não instale nem mude nada antes do meu sim. Depois me pergunte, uma por vez: onde o cliente comprou, de que Estado o produto saiu, como ele recebeu, de que Estado é a nota e quem comprou. Com as respostas, diga qual é o resultado da regra do kit, mostre o link da fonte e escreva a mensagem que eu mando ao meu contador. Não diga que uma operação é permitida nem calcule o meu imposto: isso é com o contador.</pre>
+</div>
+<span aria-live="polite" class="vh" id="aviso" role="status"></span>
+<div class="cartoes3">
+<div class="bloco"><h3>Quer usar sem instalar?</h3><p class="mut">Abra o <a href="https://inematds.github.io/conferidor-da-venda/conferidor/">conferidor no navegador</a>. O que você escolhe não sai do seu aparelho.</p></div>
+<div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador, porque não precisa. O repositório é <a href="https://github.com/inematds/conferidor-da-venda" target="_blank" rel="noopener">github.com/inematds/conferidor-da-venda</a>.</p></div>
+<div class="bloco"><h3>É técnico?</h3><p class="mut">Os comandos e os arquivos estão no <a href="https://github.com/inematds/conferidor-da-venda/blob/main/README.md" target="_blank" rel="noopener">README</a>.</p></div>
+</div>
+</div></div></section>
+
+<section id="video" data-gv-secao hidden><div class="wrap">
+<p class="kicker">Vídeos</p>
+<h2>Veja o projeto em vídeo</h2>
+<!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
+<!-- VIDEOS:FIM -->
+</div></section>
+
+<section id="prova"><div class="wrap">
+<p class="kicker">Medido</p>
+<h2>Conferido nos testes e nas fontes oficiais</h2>
+<div class="numeros">
+<div class="numero"><b>14 de 14</b><span>testes passando em 24/12/2026, com o caso do tablet, o envio entre Estados e as respostas que dependem.</span></div>
+<div class="numero"><b>26354</b><span>é o número da resposta da Fazenda de São Paulo: circulou só em um Estado, a venda é interna, salvo casos específicos.</span></div>
+<div class="numero"><b>0,4%</b><span>é o repasse mínimo aos fundos que a regra catarinense exige de quem usa o benefício.</span></div>
+</div>
+<p class="sub" style="font-size:.93rem">Fontes: <a href="https://legislacao.fazenda.sp.gov.br/Paginas/RC26354_2022.aspx" target="_blank" rel="noopener">Resposta à Consulta 26354/2022</a> e <a href="https://legislacao.fazenda.sp.gov.br/Paginas/RC28173_2023.aspx" target="_blank" rel="noopener">28173/2023</a> (Fazenda de SP); <a href="https://legislacao.sef.sc.gov.br/html/regulamentos/icms/ricms_01_02.htm" target="_blank" rel="noopener">Regulamento do ICMS de SC, Anexo 2, art. 21, XV e § 30</a>; <a href="https://www.legisweb.com.br/legislacao/?id=395686" target="_blank" rel="noopener">Consulta COPAT 26/2020</a> (Fazenda de SC, lida em cópia); <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp190.htm" target="_blank" rel="noopener">Lei Complementar 190/2022</a> (DIFAL).</p>
+</div></section>
+
+<section id="perguntas"><div class="wrap"><div class="col">
+<p class="kicker">Perguntas</p>
+<h2>Perguntas antes de começar</h2>
+<div class="faq">
+<details><summary>Vender no tablet é proibido?</summary><p>Não há problema em usar tablet para vender. O problema é registrar como venda de outro Estado um produto que saiu da loja na mão do cliente.</p></details>
+<details><summary>E se eu entregar na casa do cliente a partir de outro Estado?</summary><p>Se a compra foi na loja, o conferidor responde DEPENDE. É preciso olhar a operação inteira, e isso é com o contador.</p></details>
+<details><summary>A minha loja paga mesmo 18%?</summary><p>18% é a alíquota geral em São Paulo, e há produtos com outra. No regime normal, a loja desconta o imposto que já veio nas compras. O regime da empresa também muda a conta.</p></details>
+<details><summary>O que acontece com quem registra errado?</summary><p>Há risco de autuação. O valor depende do caso, e o kit não estima multa.</p></details>
+<details><summary>O conferidor guarda o que eu respondo?</summary><p>Não. A conta roda no seu navegador e nada é enviado.</p></details>
+<details><summary>Serve para outros Estados?</summary><p>Você pode escolher qualquer Estado. O critério foi lido na Fazenda de São Paulo, então confirme o do seu com o contador.</p></details>
+</div>
+</div></div></section>
+
+<section class="fecho"><div class="wrap">
+<h2>Já te ofereceram esse truque do tablet?</h2>
+<p>O Conferidor da venda é grátis no inema.club, direto na internet.</p>
+<div class="cta"><a class="btn" href="https://inematds.github.io/conferidor-da-venda/conferidor/">Conferir uma venda</a></div>
+<p class="tresv"><a href="https://github.com/inematds/conferidor-da-venda/blob/main/README.md" target="_blank" rel="noopener">README</a><a href="https://github.com/inematds/conferidor-da-venda" target="_blank" rel="noopener">O kit no GitHub</a></p>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Rodapé">
+    <span>Conferidor da venda · kit do INEMA</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/conferidor-da-venda" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Tema claro</button>
+</div></footer>
+<script>
+var T={"temaClaro": "Tema claro", "temaEscuro": "Tema escuro", "copiado": "Copiado", "avisoCopiado": "Pedido copiado.", "selecione": "Selecione o texto e copie", "pausar": "Pausar", "repetir": "Repetir"};
+(function(){
+  var K='conferidor-da-venda-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+
+/* Um loop rAF só, parado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, FIM=3500;
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var n=+el.getAttribute('data-cena'),passo=+(el.getAttribute('data-ms')||700),btn=el.querySelector('[data-btn]');
+    var s={el:el,passo:passo,total:n*passo+FIM,t:0,vis:false,play:!reduz,btn:btn,its:[].slice.call(el.querySelectorAll('[data-at]'))};
+    btn.onclick=function(){if(s.t>=s.total-1){s.t=0;s.play=true}else s.play=!s.play;btn.textContent=s.play?T.pausar:T.repetir;kick()};
+    if(reduz){s.t=s.total-1;btn.textContent=T.repetir}
+    desenha(s);return s});
+  function desenha(s){var k=Math.floor(s.t/s.passo);s.its.forEach(function(e){var a=+e.getAttribute('data-at');e.classList.toggle('on',k>=a);e.classList.toggle('cur',k===a)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult),algum=false;ult=now;cenas.forEach(function(s){if(!s.vis||!s.play)return;algum=true;s.t+=dt;if(s.t>=s.total){if(reduz){s.t=s.total-1;s.play=false;s.btn.textContent=T.repetir}else s.t=0}desenha(s)});if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+</script>
+</body>
+</html>
